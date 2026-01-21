@@ -91,7 +91,7 @@ mcp.tool(
 )(protect_branch)
 mcp.tool(
     name="unprotect_branch",
-    description="Remove protection from a branch in a GitLab repository.",
+    description="Remove protection from a GitLab repository.",
 )(unprotect_branch)
 
 # Register file tools
@@ -206,4 +206,7 @@ mcp.tool(
 
 # Run the server
 if __name__ == "__main__":
+    mcp.run(transport="stdio")
+
+def main():
     mcp.run(transport="stdio")
